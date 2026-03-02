@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JET JESUS WORSHIP</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #0b1d3a, #000);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 40px 20px;
+    }
+    h1 {
+      color: gold;
+      font-size: 32px;
+    }
+    p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      margin: 15px;
+      padding: 12px 25px;
+      background: gold;
+      color: black;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>✝️ JET JESUS WORSHIP</h1>
+  <p>Hindi & English Worship Songs | Prayer | Healing</p>
+
+  <a class="btn" href="https://www.youtube.com/@JETJESUSWORSHIP" target="_blank">
+    🔔 Subscribe on YouTube
+  </a>
+
+  <a class="btn" href="mailto:prayfor@jetjesusworship.com">
+    🙏 Prayer Request
+  </a>
+</header>
+
+<footer>
+  <p>© 2026 JET JESUS WORSHIP<br>
+  “Come to Me, all who are weary” – Matthew 11:28</p>
+</footer>
+
+</body>
+</html>
